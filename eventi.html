@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <!-- Viewport: necessario per il comportamento responsive su telefono -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventi | Daniele Camagna</title>
+  <meta name="description" content="Presentazioni, premiazioni e incontri di Daniele Camagna.">
+
+  <!-- Bootstrap 5: griglia, navbar, carosello, pulsanti -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons: icone (menu, frecce, social) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Font: Montserrat (header, testi) e Playfair Display (titoli delle opere) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Stile del sito -->
+  <!-- ?v=13: forza il browser a rileggere il file dopo ogni modifica (aumentare il numero se serve) -->
+  <link href="css/style.css?v=13" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <!-- Nome e ruolo al centro -->
+    <div class="container hero">
+      <h1 class="hero-name"><a href="index.html">Daniele Camagna</a></h1>
+      <p class="hero-role">Digital Humanist</p>
+    </div>
+
+    <!-- Navbar Bootstrap: voci centrate sotto il nome; sotto i 768px diventa un menu a tendina -->
+    <nav class="navbar navbar-expand-md navbar-dark" aria-label="Navigazione principale">
+      <div class="container justify-content-center">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="menu">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="biografia.html">Biografia</a></li>
+            <li class="nav-item"><a class="nav-link" href="premi.html">Premi</a></li>
+            <li class="nav-item"><a class="nav-link" href="pubblicazioni.html">Pubblicazioni</a></li>
+            <li class="nav-item"><a class="nav-link" href="eventi.html" aria-current="page">Eventi</a></li>
+            <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page">
+    <h2 class="section-title">Eventi</h2>
+    <!-- La timeline viene costruita da js/eventi.js a partire dai nodi Event del grafo -->
+    <div class="timeline" id="timeline"></div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-in">
+      <span>&copy; 2026 Daniele Camagna</span>
+      <a class="footer-mail" href="mailto:camagna.daniele@gmail.com"><i class="bi bi-envelope"></i>camagna.daniele@gmail.com</a>
+      <ul class="social list-unstyled d-flex gap-4 mb-0">
+            <li><a href="https://www.linkedin.com/in/daniele-camagna-digital-humanist" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+            <li><a href="https://github.com/danielecamagna" aria-label="GitHub"><i class="bi bi-github"></i></a></li>
+            <li><a href="https://www.instagram.com/danielecamagna" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+            <!-- Altri social disponibili, da attivare se servono:
+            <li><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></li>
+            <li><a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a></li>
+            -->
+          </ul>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS: menu a tendina, carosello e finestra immagini -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/utils.js?v=13"></script>
+  <script src="js/kg.js?v=13"></script>
+  <script src="js/eventi.js?v=13"></script>
+</body>
+</html>

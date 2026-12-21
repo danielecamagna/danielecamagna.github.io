@@ -1,0 +1,1379 @@
+@prefix : <http://github.com/danielecamagna/ontology/> .
+@prefix dan: <http://github.com/danielecamagna/knowledge-graph/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@base <http://danielecamagna.github.io/> .
+
+dan:DanieleCamagna :created dan:recensione_marina_mander ;
+    :received dan:teen_un_premio_alla_scrittura ;
+    :participatedIn dan:finale_strega_giovani_2019 .
+
+
+dan:teen_un_premio_alla_scrittura a :Award ;
+
+    :title "Strega Giovani Miglior Recensione" ;
+    :subtitle "Teen! Un premio alla scrittura" ;
+    :date "2019-06-11"^^xsd:date ;
+    :relatedImage <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSy9lLNGSFRazqAV4u06z5gDAQQQkf7wNvOY8-gTg7Cu_Gml2bvfnmD_hN&s=10> ;
+    :cover <https://www.premiostrega.it/PSP/wp-content/uploads/2022/10/FB_PS17_Matticchio_Titolo-1.jpg> ;
+    
+    :outcome "vincitore" ;
+    :institution "Fondazione Maria e Goffredo Bellonci" ;
+    :institution "BPER Banca" ;
+    
+    :awardedAt dan:finale_strega_giovani_2019 ;
+    :awardedTo dan:recensione_marina_mander ;
+
+    :isSubjectOf [:category 'articolo'; :source 'Rietinvetrina'; :resourceLink <https://www.rietinvetrina.it/premio-strega-giovani-daniele-camagna-del-rosatelli-di-rieti-premiato-a-montecitorio/>] ,
+                [:category 'articolo'; :source 'La Stampa'; :resourceLink <https://www.lastampa.it/cultura/2019/06/11/news/marco-missiroli-vince-il-premio-strega-giovani-2019-1.36540303/>] ,
+                [:category 'articolo'; :source 'il Libraio'; :resourceLink <https://www.illibraio.it/news/editoria/missiroli-premio-strega-giovani-2019-1100359/>] ,
+                [:category 'post'; :source 'Istituto Rosatelli'; :resourceLink <https://www.facebook.com/IISRosatelli/posts/complimenti-a-daniele-camagna-della-classe-iiisa-che-%C3%A8-stato-premiato-a-montecit/2181897691860222/> ] .
+
+dan:finale_strega_giovani_2019 a :Event ;
+
+    :title "Finale Premio Strega Giovani 2019" ;
+    :date "2019-06-11"^^xsd:date ;
+    :cover <https://www.illibraio.it/wp-content/uploads/2019/06/premio-strega-giovani.jpg> ;
+    :relatedImage <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFdXQbhDvCVJqK8ipuhQvHDYjBKiUei4NiTJHoRP-pQQSKZa152vi3CZ8&s=10> ; # foto mentre parlo, foto con premio, foto con prof
+    :category "premiazione" ;
+
+    :place "Roma, Palazzo Montecitorio (Sala della Regina)" .
+
+dan:recensione_marina_mander a :CreativeWork ;
+
+    :title "Recensione a L'età straniera" ;
+    :subtitle "(romanzo di Marina Mander)" ;
+    :category "recensione" ;
+
+    :presentedAt dan:finale_strega_giovani_2019 ;
+    :receivedAward dan:teen_un_premio_alla_scrittura .
+
+
+dan:intervento_montecitorio a :MediaObject ;
+
+    :resourceLink <https://www.radioradicale.it/scheda/576523/cerimonia-di-proclamazione-del-vincitore-della-sesta-edizione-del-premio-strega?i=4000763> ;
+    :category "video" ;
+
+    :shows dan:finale_strega_giovani_2019 ;
+
+    :hasDescription [:title 'Intervento a Montecitorio' ; :caption "Lettura della recensione vincitrice durante la finale del Premio Strega Giovani 2019"] .
+
+
+dan:intervento_strega_2020_bazzi a :MediaObject ;
+
+    :category "video" ;
+    :resourceLink <https://youtu.be/wq1hfgtoJOM?t=2540> ;
+    :source "Premio Strega" ;
+    :hasDescription [
+        a :Caption ;
+        :title "Premio Strega 2020" ;
+        :content "Intervento in uno degli incontri con i finalisti Strega 2020, per rivolgere domande allo scrittore Jonathan Bazzi, autore di Febbre."
+    ] ;
+    :isAbout dan:teen_un_premio_alla_scrittura,
+             dan:recensione_marina_mander ,
+             dan:finale_strega_giovani_2019 .
+
+
+
+dan:DanieleCamagna :created dan:metafisica ;
+    :received dan:premio_concorso_opera_prima_2021 ;
+    :participatedIn dan:premiazione_opera_prima_2021 .
+
+
+dan:metafisica a :CreativeWork ;
+
+    :title "Metafisica" ;
+    :category "racconto" ;
+
+    :partOf [:hasManifestation dan:connessioni] ;
+    :presentedAt dan:premiazione_opera_prima_2021 .
+
+ 
+dan:connessioni a :Publication ;
+
+    :title "Connessioni" ;
+    :date "2021-10"^^xsd:gYearMonth ;  
+    :category "antologia" ;
+    :cover <https://editriceilcastoro.it/wp-content/uploads/2021/10/connessioni_def-768x1124.jpg> ;
+
+    :publisher "Il Castoro" ;
+    :hasAuthor "AA.VV." ; 
+    :isbn "9788869669019" ;             
+    :resourceLink <https://editriceilcastoro.it/libri/connessioni/> ;
+    :purchaseLink <https://amzn.eu/d/09QONOCo> ;
+    :purchaseLink <https://www.ibs.it/connessioni-ebook-luigi-ballerini-vvaa/e/9788869669019> ;
+
+    :hasDescription [:title "Descrizione"; :content "Ciò che accade in rete è reale. Le nostre parole e i nostri atti in rete non si verificano in un universo parallelo, ma dentro la città degli uomini, in un luogo-non-fisico che tuttavia è sempre abitato da donne e uomini. E così, tutto quello che postiamo, che scriviamo e che condividiamo ha un effetto sulle persone reali, sia sui diretti destinatari dei messaggi sia su tutti coloro che li incontrano dentro la piazza virtuale. In questi dieci racconti, vincitori del Concorso Opera Prima, i giovani autori si cimentano con questi temi, aprendo una finestra sul mondo dei ragazzi e sul modo in cui vivono dentro e fuori la rete. Un’occasione per capire le connessioni che ci legano tutti."] .
+
+
+dan:premio_concorso_opera_prima_2021 a :Award ;
+
+    :title "Concorso Opera Prima 2021" ;
+    :subtitle "Virtuale è reale" ;
+    :date "2021-04-28"^^xsd:date ;
+    :cover <https://operaprima.info/wp-content/uploads/2020/07/OperaPrima_Virtuale_Reale.jpg> ;
+
+    :outcome "vincitore" ;
+    :institution "Istituto Toniolo", "Associazione Amore per il Sapere" ;
+
+    :awardedAt dan:premiazione_opera_prima_2021 ;
+    :awardedTo dan:metafisica ;
+    :isSubjectOf [:category "video"; :resourceLink <https://www.youtube.com/embed/vS6lQlN9ANs?start=211&end=230>] .
+
+
+dan:premiazione_opera_prima_2021 a :Event ;
+
+    :title "Concorso Opera Prima 2021" ;
+    :subtitle "Virtuale è reale" ;
+    :date "2021-04-28"^^xsd:date ;
+    :category "premiazione" ;
+    :cover <https://operaprima.info/wp-content/uploads/2020/07/OperaPrima_Virtuale_Reale.jpg> ;
+
+    :role "premiato" ;
+    :place "online" ;
+
+    :shownBy [:category "video"; :resourceLink <https://operaprima.info/2020-2021/evento-conclusivo/>] .
+
+
+dan:DanieleCamagna :created dan:disposto_al_disordine ;
+    :received dan:premio_sanna_2021 ;
+    :participatedIn dan:premiazione_sanna_2021 .
+
+
+dan:disposto_al_disordine a :CreativeWork ;
+
+    :title "Disposto al disordine" ;
+    :category "racconto" ;
+
+    :partOf [:hasManifestation dan:liberta_e_responsabilita] ;
+    :receivedAward dan:premio_sanna_2021 ;
+    :presentedAt dan:premiazione_sanna_2021 .
+
+
+dan:liberta_e_responsabilita a :Publication ;
+    :title "Libertà e Responsabilità" ;
+    :subtitle "Libertat i Responsabilitat" ;
+    :date "2022-02"^^xsd:gYearMonth ;
+    :category "antologia" ;
+    :cover <link-locale-github> ;
+
+    :publisher "La Banya Edicions" ;
+    :hasAuthor "AA.VV." ;
+
+    :hasDescription [:title "Descrizione"; :content "Raccolta bilingue italiano-catalano dei racconti finalisti alla terza edizione del Premio Letterario Nazionale Filippo Sanna."] .
+
+dan:premio_sanna_2021 a :Award ;
+
+    :title "Premio Sanna 2021" ;
+    :subtitle "Libertà e Responsabilità" ;
+    :date "2021-06-05"^^xsd:date ;
+
+    :outcome "vincitore" ;
+    :institution "Associazione Il Sorriso di Filippo" ;
+
+    :awardedAt dan:premiazione_sanna_2021 ;
+    :awardedTo dan:disposto_al_disordine ;
+    :isSubjectOf [:category 'video'; :resourceLink <partecipazione-rtr>] .
+
+
+dan:premiazione_sanna_2021 a :Event ;
+
+    :title "Premiazione Sanna 2021" ;
+    :date "2021-06-05"^^xsd:date ;
+    :category "premiazione" ;
+    :cover <local-url-immagine-tagliata> ;
+    :relatedImage <https://www.rietinvetrina.it/wp-content/uploads/2021/06/Polish_20210605_200940271.jpg> ,
+        <https://www.rietinvetrina.it/wp-content/uploads/2021/06/Polish_20210605_201425640.jpg> ;
+
+    :isSubjectOf [:category 'articolo'; :source 'Rietinvetrina'; :resourceLink <https://www.rietinvetrina.it/premiazione-vincitori-premio-letterario-nazionale-filippo-sanna-2021-le-foto/> ] ;
+    :shownBy [:category 'video'; :resourceLink <lettura-su-facebook-da-ritrovare>] .
+
+
+dan:DanieleCamagna :created dan:fiorivano_i_ciliegi ;
+    :received dan:premio_campiello_giovani_2021 .
+
+dan:fiorivano_i_ciliegi a :CreativeWork ;
+
+    :title "Fiorivano i ciliegi" ;
+    :category "racconto" ;
+
+    :isSubjectOf [:category 'video'; :resourceLink <https://www.youtube.com/watch?v=1A-mXeYWD7w> ] ,
+                 [:category 'video'; :resourceLink <intervento-durante-finale> ] .
+
+dan:premio_campiello_giovani_2021 a :Award ;
+
+    :title "Premio Campiello Giovani 2021" ;
+    :date "2021-03-08"^^xsd:date ;
+
+    :outcome "semifinalista" ;
+    :institution "Fondazione Il Campiello" ;
+
+    :awardedTo dan:fiorivano_i_ciliegi .
+
+
+dan:DanieleCamagna :created dan:vallecupola , 
+                         dan:vallecupola_ecosystem ;
+                :received dan:premio_campiello_giovani_2024 , 
+                          dan:premio_unindustria, 
+                          dan:premio_rocca ;
+                :participatedIn dan:semifinale_campiello_giovani_2024 , 
+                                dan:finale_campiello_giovani_2024 ,
+                                dan:premiazione_campiello_latina , 
+                                dan:presentazione_vallecupola , 
+                                dan:presentazione_vallecupola_rocca , 
+                                dan:presentazione_vallecupola_rosatelli ,
+                                dan:intervista_radio_sapienza .
+        
+dan:vallecupola a :CreativeWork ;
+
+    :title "Vallecupola" ;
+    :category "racconto" ;
+
+    :presentedAt dan:semifinale_campiello_giovani_2024 ,
+                dan:finale_campiello_giovani_2024 ,
+                dan:premiazione_campiello_latina ,
+                dan:presentazione_vallecupola ,
+                dan:presentazione_vallecupola_rocca ,
+                dan:presentazione_vallecupola_rosatelli ,
+                dan:intervista_radio_sapienza ;
+    :receivedAward dan:premio_campiello_giovani_2024 ,
+                   dan:premio_unindustria , 
+                   dan:premio_rocca ;
+    :isSubjectOf [:category "video"; :resourceLink <https://www.youtube.com/shorts/IjCVKf9Sz6k>] ;
+    :isSubjectOf [:category "immagine"; :resourceLink <disegno_ettore> ;
+                  :hasDescription [:content "Disegno realizzato dallo studente Ettore Blasi, membro del Circolo dei Lettori dell'Istituto Celestino Rosatelli di Rieti."]
+                 ] ;
+    :isSubjectOf dan:esibizione_vallecupola ;
+    :hasManifestation dan:vallecupola_sfogliabile ;
+    :partOf [:hasManifestation dan:antologia_campiello_giovani_2024] .
+
+
+dan:semifinale_campiello_giovani_2024 a :Event ;
+
+    :title "Selezione Cinquina Campiello Giovani 2024" ;
+    :date "2024-04-12"^^xsd:date ;
+    :category "semifinale" ;
+    :cover <https://www.raicultura.it/dl/img/2024/04/12/1712924658440_cam.jpg> ;
+    :relatedImage <tutte-foto-verona> ;
+
+    :place "Verona, Teatro Nuovo" ;
+
+    :shownBy [:category "video"; :resourceLink <https://youtu.be/9cvH6IYemgs?t=3783> ] .
+    
+    
+dan:premio_campiello_giovani_2024 a :Award ;
+
+    :title "Premio Campiello Giovani 2024" ;
+    :cover <https://consmontreal.esteri.it/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-08-101733-1.png> ;   
+
+    :outcome "finalista" ;
+    :institution "Fondazione Il Campiello" ;
+    
+    :awardedAt dan:semifinale_campiello_giovani_2024, dan:finale_campiello_giovani_2024 ;
+    :awardedTo dan:vallecupola ;
+    :shownBy <https://youtu.be/9cvH6IYemgs?t=7280> ;
+
+    :hasDescription [:title "Motivazione giuria" ; :content "Un ritorno a casa, da Roma a un piccolo borgo montano della Sabina, sia fisicamente che col ricordo dell'infanzia. A rivivere una stagione di giochi, ma pure l'esperienza del dolore: di un destino atroce che, dopo averti risparmiato alla guerra, ti ha distrutto con quegli stessi strumenti bellici. Un'atmosfera ricostruita con gli strumenti più propri della letteratura: lingua, ritmo, sospensione, abile resa delle atmosfere del tempo (l'immediato dopoguerra) anche con misurato impiego del vernacolo; ossia, tutto quanto concorre a trasmettere emozione."] ;
+    :isSubjectOf <articoli-e-post-al-riguardo> .
+
+
+dan:finale_campiello_giovani_2024 a :Event ;
+
+    :title "Finale Campiello Giovani 2024" ;
+    :subtitle "Note e Parole" ;
+    :date "2024-09-20"^^xsd:date ;
+    :cover <https://i.ytimg.com/vi/eZRKpIoJ0WQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBvPn6kJiZ_Va6hGwY1-EsNdpz3lg> ;
+    :category "finale" ;
+    :relatedImage <tutte-foto-venezia> ;
+
+    :role "finalista" ;
+    :place "Venezia, Teatro Carlo Goldoni" .
+
+    # se c'è, mettere qualche articolo
+
+
+dan:premiazione_campiello_latina a :Event ;
+
+    :title "Presentazione Campiello Giovani 2025" ;
+    :subtitle "e Premiazione Migliori Racconti 2024 dal Lazio" ;
+    :date "2024-11-18"^^xsd:date ;
+    :cover <https://www.un-industria.it/public/images/Save_The_Date_-_Campiello_Giovani_2025%289%29.jpeg> ;
+    :category "presentazione", "premiazione" ;
+    :relatedImage <foto-evento> ;
+
+    :role "invitato", "premiato" ;
+    :place "Latina, Teatro d'Annunzio" ;
+
+    :isSubjectOf [:category "articolo" ; :source "Unindustria" ; :resourceLink <https://www.un-industria.it/canale/gruppo-giovani-imprenditori/notizia/127492/premio-campiello-giovani-2025-presentato-a-latina/> ] .
+
+dan:premio_unindustria a :Award ;
+
+    :title "Premio Unindustria Lazio" ;
+    :subtitle "Campiello 2024" ;
+    :date "2024-11-18"^^xsd:date ;
+    
+    :outcome "vincitore" ;
+    :institution "Gruppo Giovani Imprenditori Unindustria" ;
+    
+    :awardedTo dan:vallecupola ;
+    :awardedAt dan:premiazione_campiello_latina ;
+
+    :hasDescription [:title "Motivazione" ; :content "Per la qualità letteraria e l'uso della lingua italiana."] .
+
+
+dan:premio_rocca a :Award ;
+
+    :title "Premio Letterario Rocca Sinibalda" ;
+    :date "2023-12"^^xsd:gYearMonth ;
+
+    :outcome "vincitore" ;
+    :institution "Pro Loco Rocca Sinibalda" ;
+
+    :awardedTo dan:vallecupola .
+
+
+dan:presentazione_vallecupola a :Event ;
+
+    :title "Daniele Camagna a Vallecupola" ;
+    :date "2024-08-24"^^xsd:date ;
+    :cover <locandina> ;
+    :category "presentazione" ;
+    :relatedImage <foto> ;
+
+    :place "Vallecupola" ;
+
+    :shownBy [:category "video" ; :resourceLink <https://youtu.be/eeQuVQKQsJI> ] ;
+    :isSubjectOf [:category "articolo" ; :source "Rieti Life" ; :resourceLink <https://www.rietilife.com/2024/08/23/daniele-camagna-a-vallecupola-appuntamento-al-24-agosto/> ] ;
+    :isSubjectOf [:category "articolo" ; :source "Frontiera Rieti" ; :resourceLink <https://www.frontierarieti.com/dal-campiello-a-vallecupola-incontro-con-daniele-camagna-alla-biblioteca-angelo-di-mario/> ] .
+
+
+dan:presentazione_vallecupola_rocca a :Event ;
+
+    :title "Festival di Teatro Politico" ;
+    :subtitle "Pane (extra) quotidiano" ;
+    :date "2024-08-31"^^xsd:date ;
+    :cover <locandina-rocca> ;
+    
+    :place "Rocca Sinibalda, Piazza della Vittoria" ;
+    :role "ospite" ;
+
+    :shownBy [:category "video-instagram" ; :resourceLink <link-video-insta> ] .
+
+
+dan:presentazione_vallecupola_rosatelli a :Event ;
+
+    :title "Ex Machina" ;
+    :subtitle "Prove d'autore. Esempi di eccellenza" ;
+    :date "2025-02-24"^^xsd:date ;
+    :cover <locandina-rosatelli> ;
+    :relatedImage <foto-se-ci-sono> ;
+
+    :role "ospite" ;
+    :place "Rieti, Istituto Celestino Rosatelli" .
+
+
+dan:intervista_radio_sapienza a :Event ;
+
+    :title "Post-It Eventi" ;
+    :date "2024-07-19"^^xsd:date ;
+    :cover <https://www.radiosapienza.net/2015/wp-content/uploads/2024/02/POST-IT-EVENTI.jpeg> ;
+    :category "intervista-radio" ;
+
+    :role "ospite" ;
+    :place "Radio Sapienza, Università di Roma" ;
+
+    :shownBy [:category "audio" ; :source "Radio Sapienza" ; :resourceLink <https://www.radiosapienza.net/post-it-eventi-venerdi-9-luglio-2024/> ] .
+
+
+dan:vallecupola_ecosystem a :Project ;
+
+    :title "Vallecupola Ecosystem" ;
+    :subtitle "Unveiling the Hidden Cultural Network of a Mountain Village" ;
+    :date "2025"^^xsd:gYear ;
+    :cover <https://vallecupola-ecosystem.github.io/Exhibition/images/vallecupola_ecosystem_cover.png> ;
+
+    :context "accademico" ;
+    :status "finito" ;
+
+    :relatedTo dan:vallecupola ;
+
+    :shownBy [:category "project"; :source "DHDKey"; :resourceLink <> ] ;
+    :shownBy [:category "website"; :source "Vallecupola Ecosystem"; :resourceLink <https://vallecupola-ecosystem.github.io/Exhibition> ] ;
+    :shownBy [:category "repository"; :source "GitHub"; :resourceLink <https://github.com/Vallecupola-Ecosystem/Exhibition> ] .
+
+
+dan:esibizione_vallecupola a :MediaObject ;
+
+    :resourceLink <https://www.youtube.com/embed/eZRKpIoJ0WQ?start=5642&end=5960&rel=0&modestbranding=1> ;
+    :resourceLink <https://youtu.be/eZRKpIoJ0WQ?t=5642> ;
+    :source "Teatro Goldoni, Venezia" ;
+    :category "video-esibizione" ;
+    :hasDescription [:content "Estratto del racconto Vallecupola messo in musica dal compositore Giovanni Deidda, allievo del CPM Music Institute di Franco Mussida."] .
+
+
+dan:vallecupola_sfogliabile a :Publication ;
+
+    :title "Vallecupola" ;
+    :date "2024-07-19"^^xsd:date ;
+    :category "racconto" ;
+    :cover <https://www.sfogliami.it/imgEdit.php?ac=rw&m=1920&p=/sfogliabili/299/671/_big_page_1.jpg> ;
+
+    :publisher "Fondazione Il Campiello" ;
+    :hasAuthor dan:DanieleCamagna ;
+    :open true ;
+    :resourceLink <https://www.sfogliami.it/fl/299671/t1khxc8n3u5x2xzx19tf2fygp3p57dx> ;
+    :relatedTo dan:vallecupola_spettacolo .
+
+
+dan:vallecupola_spettacolo a :CreativeWork ;
+
+    :title "Vallecupola" ;
+    :subtitle "Note e Parole 2024" ;
+    :category "spettacolo" ;
+    :date "2024-09-20"^^xsd:date ;
+    :cover <https://i.ytimg.com/vi/eZRKpIoJ0WQ/sddefault.jpg?v=66ed2595> ;
+    :relatedImage <> ;
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "Esibizione CPM."
+    ] ;
+    :presentedAt dan:finale_campiello_giovani_2024 ;
+    :relatedTo dan:vallecupola_sfogliabile ;
+    :shownBy dan:esibizione_vallecupola .
+
+
+dan:antologia_campiello_giovani_2024 a :Publication ;
+
+    :title "Campiello Giovani 2024" ;
+    :date "2024-09-20"^^xsd:date ;
+    :category "antologia" ;
+    :cover <foto-copertina-campiello> ;
+    :relatedImage <foto-evento-libri> ;
+
+    :publisher "Fondazione Il Campiello" ;
+    :hasAuthor "AA.VV." ;
+
+    :hasDescription [:title "Descrizione"; :content "Raccolta dei racconti finalisti al Premio Campiello Giovani 2024, a cura della Fondazione Il Campiello, distribuita agli eventi ufficiali del Premio." ] .
+
+
+dan:DanieleCamagna :created dan:latte_e_uva ;
+    :participatedIn dan:esperienza_valdobbiadene, dan:presentazione_conegliano .
+
+
+dan:latte_e_uva a :CreativeWork ;
+
+    :title "Latte e uva" ;
+    :category "racconto" ;
+    :cover <./img/latte_e_uva_cover.jpg> ;
+
+    :relatedTo dan:esperienza_valdobbiadene ;
+    :presentedAt dan:presentazione_conegliano ;
+    :isSubjectOf dan:video_latte_e_uva ;
+    :partOf [:hasManifestation dan:antologia_trame_di_vite_2024] .
+
+
+dan:video_latte_e_uva a :MediaObject ;
+    :category "video"; :resourceLink <https://youtu.be/Csgj7p84zx0> .
+
+
+dan:esperienza_valdobbiadene a :Event ;
+
+    :title "Trame di vite 2024" ;
+    :date "2024-09-24"^^xsd:date ;
+    :category "esperienza" ;
+
+    :place "Colline del Prosecco, Conegliano e Valdobbiadene" ;
+
+    :relatedTo dan:latte_e_uva, dan:antologia_trame_di_vite_2024 ;
+    :isSubjectOf [:category "articolo"; :resourceLink <https://winecouture.it/2024/09/21/trame-di-vite-2024-i-giovani-scrittori-sulle-colline-del-conegliano-valdobbiadene/> ] .
+
+
+dan:presentazione_conegliano a :Event ;
+
+    :title "Presentazione volume Trame di Vite" ;
+    :date "2025-09-15"^^xsd:date ;
+    :category "presentazione" ;
+    :cover <https://www.igrandivini.com/wp-content/uploads/2025/09/TramediVite_img2-1536x1152.jpeg> ;
+
+    :role "ospite" ;
+    :place "Scuola Enologica di Conegliano" ;
+
+    :isSubjectOf dan:video_latte_e_uva ;
+    :isSubjectOf [:category "articolo"; :resourceLink <https://www.igrandivini.com/news/trame-di-vite-2025-unisce-giovani-scrittori-e-viticoltura-eroica-a-conegliano-valdobbiadene/> ] .
+
+
+dan:antologia_trame_di_vite_2024 a :Publication ;
+
+    :title "Trame di Vite" ;
+    :subtitle "III Edizione" ;
+    :date "2025-09-15"^^xsd:date ;
+    :category "antologia" ;
+    :cover <https://www.prosecco.it/wp-content/uploads/2025/09/copertina-TramediVite2024.jpg> ;
+    :relatedImage <./img/trame_di_vite_quarta.jpg> ;
+
+    :open true ;
+    :resourceLink <https://www.prosecco.it/wp-content/uploads/2025/09/Trame_di_vite_2024.pdf#page=8> ;
+    :publisher "Consorzio di Tutela Conegliano Valdobbiadene Prosecco DOCG" ;
+    :hasAuthor "AA.VV." ;
+
+    :presentedAt dan:presentazione_conegliano ;
+    :isSubjectOf [:category "articolo"; :resourceLink <https://www.igrandivini.com/news/trame-di-vite-2025-unisce-giovani-scrittori-e-viticoltura-eroica-a-conegliano-valdobbiadene/> ] .
+
+
+dan:DanieleCamagna :created dan:il_foulard ;
+    :received dan:scriviamoci_2020 .
+
+
+dan:scriviamoci_2020 a :Award ;
+
+    :title "Scriviamoci 2020" ;
+    :date "2020"^^xsd:gYear ;
+    :cover <https://centroperillibro.cultura.gov.it/wp-content/uploads/2021/03/scriviamoci.jpg> ;
+
+    :outcome "selezionato" ;
+    :institution "Centro per il libro e la lettura" ;
+    :institution "Atlante digitale del ‘900 letterario" ;
+
+    :awardedTo dan:il_foulard .
+
+
+dan:il_foulard a :CreativeWork ;
+
+    :title "Il foulard rosso e nero" ;
+    :category "racconto" ;
+
+    :receivedAward dan:scriviamoci_2020 ;
+    :partOf [:hasManifestation dan:il_mondo_che_vorrei] .
+
+
+dan:il_mondo_che_vorrei a :Publication ;
+
+    :title "Il mondo che vorrei" ;
+    :subtitle "Il futuro del pianeta raccontato dai ragazzi" ;
+    :date "2021-05-06"^^xsd:date ;
+    :cover <https://www.ibs.it/images/9788831175593_0_0_536_0_75.jpg> ;
+    :category "antologia" ;
+
+    :publisher "Città Nuova" ;
+    :hasAuthor "AA.VV." ;
+    :resourceLink <https://edizionicittanuova.it/prodotto/il-mondo-che-vorrei-2/> ;
+    :purchaseLink <https://www.ibs.it/mondo-che-vorrei-futuro-del-libro-vari/e/9788831175593> ;
+    :purchaseLink <https://www.amazon.it/vorrei-futuro-pianeta-raccontato-ragazzi/dp/8831175599> ;
+    :isbn "9788831175593" ;
+
+    :hasDescription [:title "Descrizione"; :content "Il volume raccoglie i migliori testi inviati dai ragazzi delle scuole superiori italiane al concorso di scrittura Scriviamoci, promosso dal Centro per il Libro e la Lettura (CEPELL) in collaborazione con il MiBACT e il MIUR. Tema al centro dell’edizione 2020 del premio: l’Agenda ONU 2030 per lo Sviluppo sostenibile." ] .
+
+
+dan:DanieleCamagna :created dan:nonno_universo ;
+    :participatedIn dan:armonie_residenza , dan:presentazione_taverna ;
+    :received dan:call_armonie, dan:word_revo .
+
+
+dan:nonno_universo a :CreativeWork ;
+
+    :title "Nonno Universo" ;
+    :category "racconto" ;
+    :cover <https://instagram.fcia2-2.fna.fbcdn.net/v/t51.75761-15/468534139_18004714958688085_1033309117393854039_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MzUxMjA1NTY4ODMyNzI5ODE4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=3SJRRc2UHegQ7kNvwEEi4jR&_nc_oc=AdpuMSwEErtq1sPFaSptqFz6RhG2gnJvJOW8XpaShCBN5hPX5M8YV0R3l9ownTIif2o&_nc_zt=23&_nc_ht=instagram.fcia2-2.fna&_nc_gid=cCgBngo_lY0czBeAigvIDw&_nc_ss=7b789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWjw1DK--ZHUUknHuDQNBIyIHs6G5Fz2iEuBsS_GgVlqQ&oe=6B17A5E5> ;
+
+    :presentedAt dan:armonie_residenza , dan:presentazione_taverna ;
+    :partOf [:hasManifestation dan:armonie_galileo] ;
+    :receivedAward dan:call_armonie, dan:word_revo .
+
+
+dan:armonie_residenza a :Event ;
+
+    :title "D'Armonie" ;
+    :subtitle "Residenza di scrittura naturalistica a Hyle Book Festival 2023" ;
+    :date "2023-08-18"^^xsd:date ;
+    :cover <https://hylebookfestival.it/wp-content/uploads/2023/05/FACEBOOK_01-2-1536x865.png> ;
+    :category "residenza" ;
+    :relatedImage <https://hylebookfestival.it/wp-content/uploads/2024/10/417578448_923744226286312_5539591255352424384_n-1536x1024.jpg> ,
+        <https://hylebookfestival.it/wp-content/uploads/2024/10/DSC08683-768x527.jpg> ;
+
+    :place "Villaggio Mancuso, Sila" ;
+
+    :isSubjectOf [:category "video"; :resourceLink <https://youtu.be/PB0IDH-wpPM>] .
+
+
+dan:presentazione_taverna a :Event ;
+
+    :title "Armonie Culturali" ;
+    :date "2024-11-30"^^xsd:date ;
+    :category "presentazione" ;
+    :cover <https://hylebookfestival.it/wp-content/uploads/2024/11/WEB_Tavola-disegno-1_Tavola-disegno-1-2048x1151.png> ;
+    :relatedImage <https://calabriastraordinaria.it/api/image-loader?url=https%3A%2F%2Fcalabriastraordinaria.it%2Fstorage%2Fimages%2F11909%2FArmonie-culturali.jpg&w=1200&q=75> ;
+
+    :place "Archivio Pretiano di Taverna (CZ)" ;
+    :role "ospite" ;
+
+    :isSubjectOf [:category "articolo"; :resourceLink <https://hylebookfestival.it/il-30-novembre-la-presentazione-ufficiale-del-volume-di-racconti-darmonie/> ] ;
+    :isSubjectOf [:category "articolo"; :resourceLink <https://calabriastraordinaria.it/eventi/armonie-culturali> ] .
+
+
+dan:armonie_galileo a :Publication ;
+
+    :title "D'Armonie" ;
+    :subtitle "Racconti d'autore" ;
+    :date "2024-10-30"^^xsd:date ;
+    :category "antologia" ;
+    :cover <https://galileoeditore.it/wp-content/uploads/2024/10/Copertina-dArmonie-Fronte@2x.png> ;
+    :relatedImage <https://galileoeditore.it/wp-content/uploads/2024/10/Copertina-dArmonie-retro@2x.png> ,
+        <https://instagram.fcia2-2.fna.fbcdn.net/v/t51.75761-15/468534139_18004714958688085_1033309117393854039_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MzUxMjA1NTY4ODMyNzI5ODE4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=3SJRRc2UHegQ7kNvwEEi4jR&_nc_oc=AdpuMSwEErtq1sPFaSptqFz6RhG2gnJvJOW8XpaShCBN5hPX5M8YV0R3l9ownTIif2o&_nc_zt=23&_nc_ht=instagram.fcia2-2.fna&_nc_gid=cCgBngo_lY0czBeAigvIDw&_nc_ss=7b789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWjw1DK--ZHUUknHuDQNBIyIHs6G5Fz2iEuBsS_GgVlqQ&oe=6B17A5E5> ;
+
+    :publisher "Galileo Editore" ;
+    :isbn "9791281476097" ;
+    :hasAuthor "AA.VV." ;
+    :resourceLink <https://galileoeditore.it/product/darmonie-racconti-dautore/> ;
+    :purchaseLink <https://galileoeditore.it/product/darmonie-racconti-dautore/> ,
+        <https://www.ibs.it/d-armonie-racconti-d-autore-libro-associazione-culturale-hyle/e/9791281476097> ;
+
+    :presentedAt dan:presentazione_taverna ;
+
+    :isSubjectOf [:category "articolo"; :resourceLink <https://hylebookfestival.it/pubblicata-darmonie-la-raccolta-di-racconti-frutto-della-residenza-di-scrittura-naturalistica-a-hyle-2023/> ] .
+
+
+dan:call_armonie a :Award ;
+
+    :title "Call D'Armonie" ;
+    :date "2023-07-31"^^xsd:date ;
+    :cover <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmZtD6TJI4bGtpny6tQGfOIpl9Wkco8NPXnArIVd6qrmkYTTw4i1YsAa0&s=10> ;
+    :category "narrativa" ;
+
+    :outcome "vincitore" ;
+    :institution "Associazione Culturale Hyle" ;
+
+    :awardedTo dan:nonno_universo .
+
+
+dan:word_revo a :Award ;
+
+    :title "WordRevo Literary Prize" ;
+    :subtitle "Italia 2020" ;
+    :date "2020-09-30"^^xsd:date ;
+
+    :outcome "menzione" ;
+
+    :awardedTo dan:nonno_universo .
+
+
+dan:DanieleCamagna :created dan:racconto_foto ;
+    :received dan:premio_halyciae_2025 ;
+    :participatedIn dan:presentazione_halyciae_2025, dan:finale_halyciae_2025 .
+
+
+dan:racconto_foto a :CreativeWork ;
+
+    :title "Foto" ;
+    :category "racconto" ;
+    :cover <copertina-foto> ;
+
+    :receivedAward dan:premio_halyciae_2025 ;
+    :presentedAt dan:presentazione_halyciae_2025, dan:finale_halyciae_2025 ;
+
+    :hasManifestation dan:foto_topsy_kretts ;
+    :partOf [:hasManifestation dan:antologia_halyciae_2025] .
+
+
+dan:premio_halyciae_2025 a :Award ;
+
+    :title "Premio Halyciae 2025" ;
+    :subtitle "Premio Letterario della Città di Salemi" ;
+    :date "2025-07-26"^^xsd:date ;
+    :cover <https://www.concorsiletterari.net/wp-content/uploads/bandi/ass-liber-i/halyciae-premio-letterario-della-cittagrave-di-salemi/1.jpg> ;
+    :category "narrativa" ;
+
+    :outcome "vincitore" ;
+    :institution "Associazione Culturale Liber...i" ;
+
+    :awardedTo dan:racconto_foto ;
+    :awardedAt dan:presentazione_halyciae_2025, dan:finale_halyciae_2025 ;
+    :hasDescription [:title "Commento Angelo Di Carlo"; :content "Pur mantenendosi nell’alveo di una trama e di una storia già tristemente note - riportando all’attenzione tutto un genere di situazioni che continuano a minare la psiche giovanile - Foto non è solo un racconto lineare e ben sviluppato: è un documento, una chiave di lettura essenziale per intercettare pensieri e fragilità delle nuove generazioni, per provare a comprenderli, anche nelle difficoltà, nelle loro spirali emotive, anche nelle contraddizioni e ossessioni."] ;
+    :hasDescription [:title "Commento Topsy Kretts"; :content "Il racconto “Foto” non potrebbe essere più contemporaneo. In un momento storico in cui i nostri dati sensibili sono sempre più compromessi, in pasto a leoni da tastiera o manipolatori, esso aggiunge un dato ancora più triste: fidarsi del prossimo e delle sue intenzioni è sempre più difficile. Bisogna leggere tutto il racconto e arrivare alla frase finale, rendersi conto che non tutto è perduto. È difficile. Ma i racconti brevi possono aiutarci nella consapevolezza e fungere anche da “strumento sociale”."] .
+
+
+dan:finale_halyciae_2025 a :Event ;
+
+    :title "Finale Premio Halyciae 2025" ;
+    :subtitle "SalìberFest" ;
+    :date "2025-07-26"^^xsd:date ;
+    :category "finale" ;
+    :cover <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR67o9AM8DRKKeMBNR0JTlQqqVSSKClm0OsRef_WxFd8g&s> ;
+    :relatedImage <> ;
+
+    :role "vincitore" ;
+    :place "Salemi, Chiostro di Sant'Agostino" ;
+
+    :isSubjectOf [:category "video"; :resourceLink <https://www.instagram.com/reel/DSKeqAyDDRi/> ] ;
+    :shownBy [:category "video"; :resourceLink <https://youtu.be/mWLJF86OdM8?t=2320> ] .
+
+
+dan:presentazione_halyciae_2025 a :Event ;
+
+    :title "Presentazione Raccolta Giovani Fragili" ;
+    :subtitle "Premio Halyciae, SalìberFest 2025" ;
+    :date "2025-07-25"^^xsd:date ;
+    :category "presentazione" ;
+    :cover <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROBsO_qLUiVkTYay1ZIcUGocGqUdDqkal6WzUye4hpcQ&s> ;
+    :relatedImage <> ;
+
+    :place "Salemi, Chiostro di Sant'Agostino" ;
+    :role "ospite" ;
+
+    :shownBy [:category "video"; :resourceLink <https://youtu.be/Bq11hVsHU3A> ] .
+
+
+dan:antologia_halyciae_2025 a :Publication ;
+
+    :title "Giovani Fragili" ;
+    :subtitle "Racconti finalisti Premio Halyciae 2025" ;
+    :date "2025-07"^^xsd:gYearMonth ;
+    :category "antologia" ;
+    :cover <https://static.wixstatic.com/media/420123_5df2ad21754a4fd7a7c330bc2b7678fd~mv2.jpg/v1/fill/w_448,h_689,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/420123_5df2ad21754a4fd7a7c330bc2b7678fd~mv2.jpg> ;
+
+    :publisher "Angelo Mazzotta Editore" ;
+    :hasAuthor "AA.VV." ;
+    :purchaseLink <https://www.selinuntelibri.com/product-page/giovani-fragili> ;
+    :resourceLink <https://www.selinuntelibri.com/product-page/giovani-fragili> ;
+
+    :presentedAt dan:presentazione_halyciae_2025 ;
+    :hasDescription [:title "Descrizione"; :content "Ci sono racconti che non si lasciano addomesticare. Che non cercano scorciatoie, non chiedono indulgenza, non offrono soluzioni. Racconti che pongono domande, che restano aperti, irrisolti, vivi. In questa antologia ne troverete cinque. Cinque storie diverse, ma accomunate da una stessa urgenza: dire l’esperienza - fragile, luminosa, contraddittoria - dell’essere giovani oggi." ] .
+
+
+dan:foto_topsy_kretts a :Publication ;
+
+    :title "Foto" ;
+    :date "2025-09"^^xsd:gYearMonth ;
+    :category "racconto" ;
+    :cover <https://topsykretts.it/wp-content/uploads/2025/09/Foto-dipinto-ad-olio-che-ritrae-una-chat-di-Instagram-con-messaggi-e-foto-min-600x600.png> ,
+        <https://scontent.cdninstagram.com/v/t51.82787-15/545021842_17983453676893563_8655753221064777764_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=to52AHCsDnQQ7kNvwGEuZrt&_nc_oc=AdpYmrMxL75sOERG1t_Vzi26ueMqThc-XBd8mN5ALNPClwbFVl5XeyFlhQWf2WGoYDs&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=DpGLj-ynYrKQGRNfXk-xQQ&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUaFsMsbY1xxaB0g23ZZcJU9-keCRzJJfQl5xWlmS9VWg&oe=6B1DBC81> ;        
+    
+    :publisher "Topsy Kretts" ;
+    :hasAuthor dan:DanieleCamagna ;
+    :resourceLink <https://topsykretts.it/foto/> ;
+    :open true ;
+
+    :hasDescription [:title "Descrizione"; :content "descr" ] ;
+    :isSubjectOf [:category "Daniele Camagna su Topsy Kretts"; :resourceLink <https://topsykretts.it/daniele-camagna/> ] .
+
+
+dan:DanieleCamagna :created dan:ciliegino ;
+    :received dan:premio_halyciae_2026 ;
+    :participatedIn dan:premiazione_halyciae_2026 .
+
+
+dan:ciliegino a :CreativeWork ;
+
+    :title "Ciliegino" ;
+    :category "racconto" ;
+    :cover <copertina-ciliegino> ;
+
+    :receivedAward dan:premio_halyciae_2026 ;
+    :presentedAt dan:premiazione_halyciae_2026 ;
+
+    :partOf [:hasManifestation dan:antologia_halyciae_2026] .
+
+
+dan:premio_halyciae_2026 a :Award ;
+
+    :title "Premio Halyciae 2026" ;
+    :subtitle "Premio Letterario della Città di Salemi" ;
+    :date "2026-05-24"^^xsd:date ;
+    :cover <https://www.concorsiletterari.net/wp-content/uploads/bandi/ass-liber-i/halyciae-premio-letterario-della-cittagrave-di-salemi/1.jpg> ;
+    :category "narrativa" ;
+
+    :outcome "finalista" ;
+    :institution "Associazione Culturale Liber...i" ;
+
+    :awardedTo dan:ciliegino ;
+    :awardedAt dan:premiazione_halyciae_2026 .
+
+
+dan:premiazione_halyciae_2026 a :Event ;
+
+    :title "Finale Premio Halyciae 2026" ;
+    :subtitle "SalìberFest" ;
+    :category "finale" ;
+    :date "2026-07-24"^^xsd:date ;
+    :cover <https://scontent.fcia2-2.fna.fbcdn.net/v/t51.82787-15/747218185_18095405138629115_5128540695684932408_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1800&ctp=s1440x1800&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TtB2EcVNw_gQ7kNvwH4dc0R&_nc_oc=AdpMmKanmHJn8I_dRFk7QkYusY2XAgLT_HL8pmisS-P8-EDXIlolagXDuKwfHERvRZk&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=cqsowDMkhh2fk9s9xd9upQ&_nc_ss=7b389&oh=00_AQWAf1MK2YgMTvrh5-5MWgXfYgapYI2irQoBt2kauJDRkw&oe=6B1CB396> ;
+    :relatedImage <> ;
+
+    :place "Salemi, Castello Normanno Svevo" ;
+    :role "finalista" .
+
+
+dan:antologia_halyciae_2026 a :Publication ;
+
+    :title "Corpo" ;
+    :subtitle "Racconti Finalisti Premio Halyciae 2026" ;
+    :category "antologia" ;
+    :date "2026-07-24"^^xsd:date ;
+    :cover <https://scontent.fcia2-2.fna.fbcdn.net/v/t51.82787-15/746429365_18095405144629115_76200075372976873_n.jpg?stp=dst-jpg_tt6&cstp=mx1130x1412&ctp=s1130x1412&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VwwheW0NK6cQ7kNvwEV7Zci&_nc_oc=Adpme-rcE8apWOjcZ8kH6CB-xEsgskPkbDKA5Klp8JzEpmniC3mgCTpM2AkkJc_5_gk&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=pKPIn0hRShxkZUdgh4vERA&_nc_ss=7b389&oh=00_AQVnVMUqDXMZ7WdZPgfPkhFoy1zQ8Gfo16U0-OOVI29yAQ&oe=6B1CAA3B> ;
+    :relatedImage <> ;
+
+    :publisher "Associazione Liber...i" ;
+    :purchaseLink <https://www.associazioneliberi.com/premio-halyciae#antologia> ;
+    :resourceLink <https://www.associazioneliberi.com/premio-halyciae#antologia> ;
+    :hasAuthor "AA.VV." ;
+
+    :presentedAt dan:premiazione_halyciae_2026 .
+
+
+dan:DanieleCamagna
+    :created dan:passioni_tesi , 
+             dan:passioni_progetto ;
+    :received dan:premio_nabokov_2024 , 
+              dan:premio_inedito_2025 ;
+    :participatedIn dan:finale_nabokov_2024 , 
+                    dan:presentazione_passioni_salone_del_libro_2025 ,
+                    dan:presentazione_passioni_terracina_book_festival_2025 .
+
+
+dan:passioni_tesi a :CreativeWork ;
+
+    :title "PASsioni" ;
+    :subtitle "La geografia delle emozioni nell'immaginario pasoliniano di Ragazzi di vita, a partire da un'applicazione di Sentiment Analysis" ;
+    :category "tesi di laurea" ;
+    :date "2024-09-27"^^xsd:date ;
+    :cover <> ;
+
+    :hasDescription [
+        a :Caption ;
+        :title "Abstract" ;
+        :content "contenuto abstract"
+    ] ;
+    :presentedAt dan:finale_nabokov_2024 , 
+                 dan:presentazione_passioni_salone_del_libro_2025 ,
+                 dan:presentazione_passioni_terracina_book_festival_2025 ;
+    :receivedAward dan:premio_nabokov_2024 , 
+                   dan:premio_inedito_2025 ;
+    :isSubjectOf dan:video_passioni ;
+    :relatedTo dan:passioni_progetto .
+
+
+dan:video_passioni a :MediaObject ;
+    :category "video" ;
+    :resourceLink <https://youtu.be/C7UDRNPNavY> ;
+    :hasDescription [
+        a :Caption ;
+        :title "Spiegazione del progetto" ;
+        :content "Presentazione di PASsioni, che ha poi vinto il concorso."
+    ] ;
+    :isAbout dan:passioni_tesi, dan:passioni_progetto .
+
+
+dan:passioni_progetto a :Project ;
+
+    :title "PASsioni" ;
+    :subtitle "La geografia delle emozioni nell'immaginario pasoliniano di Ragazzi di vita, a partire da un'applicazione di Sentiment Analysis" ;
+    :date "2024-02"^^xsd:gYearMonth ;
+    :date "2024-09"^^xsd:gYearMonth ;
+    :cover <> ;
+
+    :context "Laura Triennale in Lettere Moderne · La Sapienza" ;
+    :status "Finito" ;
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "descrizione del progetto"
+    ] ;
+
+    :presentedAt dan:finale_nabokov_2024 , 
+                 dan:presentazione_passioni_salone_del_libro_2025 ,
+                 dan:presentazione_passioni_terracina_book_festival_2025 ;
+    :receivedAward dan:premio_nabokov_2024 , 
+                   dan:premio_inedito_2025 ;
+    :isSubjectOf dan:video_passioni ;
+    :hasDocumentation dan:passioni_tesi .
+
+
+dan:premio_nabokov_2024 a :Award ;
+
+    :title "Premio Nabokov 2024" ;
+    :category "Saggistica Inedita" ;
+    :date "2025-03-29"^^xsd:date ;
+    :cover <https://i0.wp.com/www.premionabokov.com/wp-content/uploads/2025/01/cropped-logo-nabokov.jpg> ;
+
+    :outcome "vincitore" ;
+    :awardedAt dan:finale_nabokov_2024 ;
+    :awardedTo dan:passioni_tesi, dan:passioni_progetto .
+
+dan:premio_inedito_2025 a :Award ;
+
+    :title "Premio InediTo" ;
+    :subtitle "Colline di Torino" ;
+    :category "Saggistica" ;
+    :date "2025-03-29"^^xsd:date ;
+    :cover <https://www.premioinedito.it/wp-content/uploads/2024/11/Logo-PremioInediTO_AI.png> ;
+
+    :outcome "finalista" ;
+    :institution "Associazione Il Camaleonte" ;
+
+    :awardedTo dan:passioni_tesi, dan:passioni_progetto .
+
+
+dan:finale_nabokov_2024 a :Event ;
+
+    :title "Finale Premio Nabokov 2024" ;
+    :category "finale" ;
+    :date "2025-03-29"^^xsd:date ;
+    :cover <https://www.concorsiletterari.net/wp-content/uploads/bandi/piergiorgio74/premio-letterario-nabokov---xix-edizione/premio-letterario-nabokov-xix-edizione.jpg> ;
+    :relatedImage <> ;
+
+    :place "Teatro Comunale di Novoli, Lecce" ;
+    :role "vincitore" ;
+    :isSubjectOf <articoli> ; # anche quello nella rivista novolese
+    :shownBy <video-finale-nabokov> .
+
+
+dan:presentazione_passioni_salone_del_libro_2025 a :Event ;
+
+    :title "Presentazione PASsioni al Salone del Libro 2025" ;
+    :category "presentazione" ;
+    :date "2025-05-18"^^xsd:date ;
+    :cover <https://tralerighelibri.wordpress.com/wp-content/uploads/2025/05/sito_pagina_salto25.jpg> ;
+    :relatedImage <> ;
+
+    :place "Torino Lingotto Fiere, Stand Tralerighe" ;
+    :role "ospite" ;
+    :isSubjectOf [:category "articolo" ; :resourceLink <https://tralerighelibri.wordpress.com/2025/05/09/tralerighe-libri-verso-il-salone-internazionale-del-libro-di-torino-2025/>] ;
+    :shownBy [:category "video" ; :resourceLink <https://youtu.be/ayDm6p4gwds> ] .
+
+
+dan:presentazione_passioni_terracina_book_festival_2025 a :Event ;
+
+    :title "Presentazione PASsioni al Terracina Book Festival" ;
+    :category "presentazione" ;
+    :date "2025-09-05"^^xsd:date ;
+    :cover <https://citynews-latinatoday.stgy.ovh/~media/25962741566467/terracina-book-festival-2025.jpg> ;
+    :relatedImage <tutte-foto> ;
+
+    :place "Stabilimento Bahia, Lungomare Circe, Terracina" ;
+    :role "ospite" ;
+    :isSubjectOf [:category "articolo" ; :resourceLink <https://leggeretutti.eu/terracina-book-festival-preparatevi-a-volare/> ] ;
+    :isSubjectOf [:category "articolo" ; :resourceLink <https://www.latinatoday.it/eventi/terracina-book-festival-2025.html> ] ;
+    :isSubjectOf [:category "post" ; :resourceLink <> ] .
+
+
+dan:DanieleCamagna :participatedIn dan:inteligo_2026 .
+dan:inteligo_2026 a :Event ;
+
+    :title "Inteligo 2026" ;
+    :subtitle "Naturale Artificiale. La doppia elica del pensiero" ;
+    :category "training camp" ;
+    :date "2026-07-04"^^xsd:date ;
+    :cover <https://www.inteligo.it/wp-content/uploads/2026/06/6x3-inteligo-1-2048x1024.jpg> ;
+    :relatedImage <foto-evento-inteligo> ;
+
+    :place "Rieti, Complesso di Santa Lucia" ;
+    :role "oratore" ;
+
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "Partecipazione con l'intervento dal titolo “Su pascoli erbosi mi fa riposare. Scarico cognitivo e abbandono nel paesaggio dematerializzato della religione tecnologica”."
+    ] ;
+    :isSubjectOf [
+        a :MediaObject ;
+        :category "video"; 
+        :resourceLink <https://www.rainews.it/video/2026/07/con-lia-dobbiamo-restare-la-mente-non-diventare-il-braccio-6fe861d1-4163-4018-bd77-e51ce5a4bd18.html> ;
+        :hasDescription [
+            a :Caption ;
+            :title "Intervista per Rai News" ;
+        ]
+    ];
+    :shownBy [
+        a :MediaObject ;
+        :category "video"; 
+        :resourceLink <https://www.youtube.com/embed/pnj9w_OHHqc?start=1450&end=1881> ;
+        :hasDescription [
+            a :Caption ;
+            :title "Intervento a Inteligo 2026" ;
+        ]
+    ];
+    :isSubjectOf [
+        a :MediaObject ;
+        :category "Programma" ;
+        :resourceLink <https://www.inteligo.it/wp-content/uploads/2026/07/programma-a5-inteligo.pdf> ;
+        :hasDescription [
+            a :Caption ;
+            :title "Programma Inteligo 2026" ;
+        ]
+    ];
+    :isSubjectOf [
+        a :MediaObject ;
+        :category "Sito Inteligo" ;
+        :resourceLink <https://www.inteligo.it> ;
+        :hasDescription [
+            a :Caption ;
+            :title "Sito ufficiale Inteligo" ;
+        ]
+    ].
+
+
+dan:DanieleCamagna :created dan:don_alfredo ;
+    :received dan:premio_mecarelli_zarletti ;
+    :participatedIn dan:biblioteca_in_scena .
+
+
+dan:don_alfredo a :CreativeWork ;
+    
+    :title "Don Alfredo" ;
+    :category "racconto" ;
+    :presentedAt dan:biblioteca_in_scena ;
+    :receivedAward dan:premio_mecarelli_zarletti .
+
+
+dan:premio_mecarelli_zarletti a :Award ;
+
+    :title "Premio Mecarelli Zarletti" ;
+    :category "narrativa" ;
+    :date "2024-12-22"^^xsd:date ;
+    :cover <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmpfHhe5g0nChZ4gt2N0xbS40yaKI7MWMQzaZpXLGNdksc-im4BHZ-Wng&s=10> ;
+    :relatedImage <https://scontent.fcia2-2.fna.fbcdn.net/v/t39.30808-6/482235132_629846463089654_7895983572097446168_n.jpg?stp=dst-jpg_tt6&cstp=mx662x662&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=sFLl90IvYQMQ7kNvwEGROje&_nc_oc=AdqKUmz_mYx9-SQDTLkQPEHHB8rUsb0403Mt4X6rpCUUowRLQ0ziiCRLrMMlEydrTI8&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=UhVS_EfJ9fCchP7POhbiag&_nc_ss=7b389&oh=00_AQWgNX4OgyLw78NM9C6NindKG83giwmowzj3xhREfxPXTQ&oe=6B1D146A> ;
+
+    :outcome "vincitore" ;
+    :institution "Sinergia APS" ;
+    :awardedAt dan:biblioteca_in_scena ;
+    :awardedTo dan:don_alfredo .
+
+
+dan:biblioteca_in_scena a :Event ;
+
+    :title "Biblioteca in scena" ;
+    :subtitle "La memoria degli sconosciuti" ;
+    :category "spettacolo", "premiazione" ;
+    :date "2024-12-21"^^xsd:date ;
+    :cover <https://scontent.fcia2-2.fna.fbcdn.net/v/t39.30808-6/867085513_122280455588248835_1148187780225992986_n.avif?stp=dst-jpg_tt6&cstp=mx1292x1870&ctp=p526x296&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LYmyUXWXPzsQ7kNvwGYhml8&_nc_oc=AdokKuuutuR7c94KduQS5QzrVJw1MtqFLZ2q_CQ38lriQOt2J01YYb9xk3xeA0p1tfo&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=evlq18YPqQGNPCAGv7yMbA&_nc_ss=7b389&oh=00_AQU-5Xh2y1ba0GTA6rJOmFJ5BqkWeiQoaxwT8h52OKW0pA&oe=6B1D0D04> ;
+    :relatedImage 
+        <https://scontent.fcia2-2.fna.fbcdn.net/v/t39.30808-6/904645921_1126155370125425_1881499713958940419_n.avif?stp=dst-jpg_tt6&cstp=mx960x640&ctp=s960x640&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Wifr2j99kt4Q7kNvwEA-JOM&_nc_oc=AdpWQz7b0P3K0uMgFFv9Q1omrWNu-T9UCBcjCO6fHGB1vZg26PkWnjOWasfqV2rYPKY&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=wN97-apzlN9tOsJvlQjtHA&_nc_ss=7b389&oh=00_AQXBXc2qQ9W1YejTWsMeUa1s8_4IClomA4L9wZPSsdPclg&oe=6B1D07AA> ,
+        <https://scontent.fcia2-2.fna.fbcdn.net/v/t39.30808-6/901797172_1126155323458763_3773591501632132115_n.avif?stp=dst-jpg_tt6&cstp=mx960x640&ctp=s960x640&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=U4Cynq9Zq4QQ7kNvwHlS2ju&_nc_oc=AdqlIDhRWWOUQo8YRYkER4ht8rza8ZiIALPzO-z1IT6ZCv_bwreZSqJ2j5UlVMefmso&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=4LQgySkxaJ818nsHcBUSQg&_nc_ss=7b389&oh=00_AQVvxQBMwrYq3yeFvUigx58-q4RQpSOAj2rbRK3XBXYZ8w&oe=6B1D1F51> ;
+    
+    :place "Monterotondo, Biblioteca Comunale Angelani" ;
+    :role "ospite", "premiato" ;
+    
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "Evento conclusivo dei laboratori del progetto Biblio@ttivi a cura dell'associazione Sinergia APS. In occasione dello spettacolo sono stati anche premiati i vincitori della I edizione del premio Mecarelli/Zarletti 24/25, i cui testi sono stati recitati e messi in scena."
+    ] .
+
+
+dan:DanieleCamagna :created dan:recensione_urlo_universo ;
+    :received dan:premio_migliori_recensioni_asimov ;
+    :participatedIn dan:finale_asimov_2020 .
+
+
+dan:recensione_urlo_universo a :CreativeWork ;
+
+    :title "Recensione a L'urlo dell'universo" ;
+    :subtitle "Saggio di Dario Menasce" ;
+    :category "recensione" ;
+
+    :presentedAt dan:finale_asimov_2020 ;
+    :receivedAward dan:premio_migliori_recensioni_asimov ;
+    :isSubjectOf [
+        a :MediaObject ;
+        :category "video" ;
+        :resourceLink <https://youtu.be/TCeyBT9iNAs> ;
+        :isAbout dan:recensione_urlo_universo 
+    ];
+    :shownBy [ 
+        a :MediaObject ;
+        :category "sito" ;
+        :resourceLink <https://asimov.ca.infn.it/asimov/recensioni_vincitrici_asimov.php?anno=2020&id_libro=2> ;
+        :source "Premio Asimov" ;
+        :hasDescription [
+            a :Caption ;
+            :title "Recensione" ;
+            :content "Testo pubblicato sul sito del Premio Asimov"
+        ] ;
+        :shows dan:recensione_urlo_universo ;
+    ] .
+
+
+dan:premio_migliori_recensioni_asimov a :Award ;
+
+    :title "Premio Asimov Migliori Recensioni" ;
+    :subtitle "Per l'editoria scientifica" ;
+    :date "2020-05-15"^^xsd:date ;
+    :cover <https://www.premio-asimov.it/site/wp-content/uploads/2019/11/PREMIO-ASIMOV_2020-e1588927452139.png> ;
+
+    :outcome "vincitore" ;
+    :institution "Istituto Nazionale di Fisica Nucleare" ;
+    
+    :awardedAt dan:finale_asimov_2020 ;
+    :awardedTo dan:recensione_urlo_universo .  
+
+
+dan:finale_asimov_2020 a :Event ;
+
+    :title "Finale Nazionale Premio Asimov 2020" ;
+    :category "finale" ;
+    :date "2020-05-15"^^xsd:date ;
+    :cover <https://i.ytimg.com/vi/ejhz67w326c/maxresdefault.jpg> ;
+
+    :place "online" ;
+    :role "premiato" ;
+
+    :isSubjectOf [ 
+        a :MediaObject ; 
+        :category "articolo" ; 
+        :resourceLink <https://www.gssi.it/communication/news-events/item/9687-premio-asimov-2020-vince-hannah-fry-con-hello-world>
+    ];
+
+    :shownBy [
+        a :MediaObject ;
+        :category "video" ;
+        :resourceLink <https://youtu.be/ejhz67w326c?t=2796> ;
+        :hasDescription [
+            a :Caption ;
+            :title "Intervento alla finale Asimov" ;
+        ] ;
+        :isAbout dan:recensione_urlo_universo ;
+        :shows dan:finale_asimov_2020 ;
+    ] .
+
+
+dan:DanieleCamagna :created dan:review_vespasiano_bisticci ;
+    :received dan:sedt_prize ;
+    :participatedIn dan:sedt_award_ceremony .
+
+
+dan:review_vespasiano_bisticci a :CreativeWork ;
+
+    :title "Recensione a Lettere di Vespasiano da Bisticci" ;
+    :subtitle "(Edizione critica digitale a cura di Francesca Tomasi)" ;
+    :category "recensione" ;
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "Elaborato redatto per l'esame di Scholarly Editing and Digital Textuality nell'ambito della magistrale in Digital Humanities."
+    ] ;
+    :presentedAt dan:sedt_award_ceremony ;
+    :receivedAward dan:sedt_prize .
+
+
+dan:sedt_prize a :Award ;
+
+    :title "SEDT Prize" ;
+    :subtitle "VI Edition" ;
+    :date "2025-10-13"^^xsd:date ;
+    :cover <https://dharc-org.github.io/boldh/assets/img/SVG/logo/logo-no-borders.svg> ;
+    
+    :outcome "Secondo classificato" ;
+    :institution "Digital Humanities and Digital Knowledge Master Degree (UniBo)" ;
+    :awardedAt dan:sedt_award_ceremony ;
+    :awardedTo dan:review_vespasiano_bisticci .    
+
+
+dan:sedt_award_ceremony a :Event ;
+
+    :title "DHDK Welcome Day 2025/26" ;
+    :subtitle "and VI SEDT Award Ceremony" ;
+    :date "2025-10-13"^^xsd:date ;
+
+    :place "UniBo, FICLIT, Aula Traina" ;
+    :role "premiato" .   
+
+
+dan:DanieleCamagna :created dan:dh_cosmic_guardians ;
+    :received dan:tre_premi_per_le_dh ;
+    :participatedIn dan:dalla_d_alla_h .
+
+
+dan:dh_cosmic_guardians a :CreativeWork ;
+
+    :title "DH: Cosmic Guardians of Culture" ;
+    :category "disegno" ;
+    :cover <dh-cosmic-guardians-disegno> ;
+
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content """Disegno realizzato per il concordo Tre Premi per le DH, nell'ambito del corso di laurea magistrale in Digital Humanities.
+        L’opera si propone di rivelare allo spettatore fasi e aspetti delle Digital Humanities con impatto scenico, mescolando suggestioni.
+        ...
+        """
+    ] ;     
+    :presentedAt dan:dalla_d_alla_h ;
+    :receivedAward dan:tre_premi_per_le_dh .
+
+
+dan:tre_premi_per_le_dh a :Award ;
+
+    :title "Tre premi per le DH" ;
+    :date "2026-05-20"^^xsd:date ;
+    :cover <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoRyvz9XJ2NwYJE-__9Q0szvoKcb5suqRAEj-UhoyTrQ&s=10> ;
+
+    :outcome "terzo classificato" ;
+    :institution "UniBo", "BolDH" ;
+
+    :isSubjectOf [ a :MediaObject ; :resourceLink <https://bandi.unibo.it/s/ficlit/bando-per-l-assegnazione-di-tre-premi-in-denaro-per-la-realizzazione-di-un-opera-artistica-sui-temi-delle-digital-humanities-riservato-a-studenti-esse-iscritti-e-al-corso-di-laurea-magistrale-in-digital-humanities-and-digital-knowledge-lm-43-e-al-corso-di> ] ;
+    :awardedAt dan:dalla_d_alla_h ;
+    :awardedTo dan:dh_cosmic_guardians .  
+
+
+dan:dalla_d_alla_h a :Event ;
+
+    :title "Dalla D alla H" ;
+    :subtitle "Le Digital Humanities raccontate dalle studentesse e gli studenti dell’Università di Bologna" ;
+    :category "premiazione", "mostra" ;
+    :date "2026-05-20"^^xsd:date ;
+    :cover <https://www.unibo.it/it/eventi/evento/@@immagine_evento/5ca3b72c-3e4e-4fbe-837f-be009af12a96/Screenshot-2026-03-17-at-13-44-50.jpg> ;
+    # devo sostituire con la locandina completa
+    :relatedImage <https://dharc-org.github.io/boldh/assets/img/photogallery/from_d_to_h/from_d_to_h_1.jpeg> ,
+        <https://dharc-org.github.io/boldh/assets/img/photogallery/from_d_to_h/from_d_to_h_4.jpeg> ,
+        <https://dharc-org.github.io/boldh/assets/img/photogallery/from_d_to_h/from_d_to_h_9.jpeg> ,
+        <https://dharc-org.github.io/boldh/assets/img/photogallery/from_d_to_h/from_d_to_h_19.jpeg> ,
+        <https://dharc-org.github.io/boldh/assets/img/photogallery/from_d_to_h/from_d_to_h_36.jpeg> ;
+
+    :place "Bologna, FICLIT" ;
+    :role "premiato" ;
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "Inaugurazione in facoltà della mostra con le opere grafiche realizzate dagli studenti di Digital Humanities e premiazione delle migliori."
+    ] ;
+    :isSubjectOf [ a :MediaObject ; :resourceLink <https://www.unibo.it/it/eventi/evento/dalla-d-alla-h> ] ;
+    :shownBy <presentazione-dh-daniele> .
+
+
+
+dan:DanieleCamagna :created 
+    dan:ten_little_nodes ,
+    dan:progetto_info_vis ,
+    dan:leoberti , 
+    dan:cilekler .
+
+
+dan:cilekler a :Project ;
+
+    :title "Çilekler" ;
+    :subtitle "Time Detective Interactive Experience" ;
+    :date "2025-07"^^xsd:gYearMonth ;
+    :cover <./assets/images/cilekler_logo.jpg> ;
+    
+    :context "accademico" ;
+    :status "finito" ;
+
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "Gioco sviluppato in Twine che funge da demo per una possibile esperienza museale interattiva. Nei panni di un “Detective del Tempo”, il giocatore deve esplorare il Museo Davia Bargellini di Bologna, scoprendo e correggendo le anomalie temporali causate nelle opere da un'intelligenza artificiale ribelle nota come “The Artisan”. Le scelte del giocatore e la sua abilità nel risolvere gli enigmi determineranno il destino della linea temporale."
+    ] ;
+    :hasDocumentation <https://grandtuvalet.github.io/Cilekler/cilekler_documentation.html> ;
+
+    :shownBy [:category "project"; :source "DHDKey"; :resourceLink <> ] ;
+    :shownBy [:category "website"; :source "Çilekler"; :resourceLink <https://grandtuvalet.github.io/Cilekler/> ] ;
+    :shownBy [:category "repository"; :source "GitHub"; :resourceLink <https://github.com/grandtuvalet/cilekler> ] .
+
+
+dan:leoberti a :Project ;
+
+    :title "LeoBERTi" ;
+    :subtitle "Verso la costruzione di un modello per la datazione automatica di testi leopardiani" ;
+    :date "2026-06"^^xsd:gYearMonth ;
+    :date "2026-07"^^xsd:gYearMonth ;
+    :cover <./assets/images/leoberti_logo.jpg> ;
+
+    :context "accademico" ;
+    :status "finito" ;
+    :hasDocumentation <./documents/paper_leoberti> ;
+
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content """Progetto volto ad allenare un modello di Machine Learning per la stima automatica dell’anno di composizione 
+        dei testi di Giacomo Leopardi. Lo scopo è supportare quantitativamente le ipotesi dei filologi su testi di dubbia datazione.
+        In particolare, sono stati ottimizzati modelli pre-addestrati della famiglia BERT su un corpus etichettato dello Zibaldone."""
+    ] .
+
+
+dan:ten_little_nodes a :Project ;
+
+    :title "Ten Little Nodes" ;
+    :subtitle "A Network Analsysis of Agatha Christie’s Murder-Mystery Novel" ;
+    :date "2025-12"^^xsd:gYearMonth ;
+    :date "2026-04"^^xsd:gYearMonth ;
+    :cover <https://github.com/Computational-Detectives/And-Then-There-Were-Some/blob/main/images/project_logo.png> ;
+
+    :context "accademico" ;
+    :status "finito" ;
+    :hasDocumentation <./documents/paper_ten_little_nodes.pdf> ;
+
+
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content """Progetto svolto per l'esame di Network Analysis nell'ambito del corso di laurea magistrale in Digital Humanities.
+            Il progetto si propone di analizzare in modo dinamico l'evoluzione della rete sociale dei personaggi nel romanzo di Agatha Christie Dieci 
+            Piccoli Indiani, allo scopo di individuare l'identità del killer misterioso prima della fine."""
+    ] ;
+    :shownBy [:category "repository"; :source "GitHub"; :resourceLink <https://github.com/Computational-Detectives/And-Then-There-Were-Some/tree/main> ] .
+
+
+dan:DanieleCamagna :created dan:addio_friuli ;
+    :participatedIn dan:high_school_ppp_2025 ;
+    :received dan:galileo_shots_2026 .
+
+
+dan:addio_friuli a :CreativeWork ;
+
+    :title "Addio Friuli" ;
+    :category "racconto" ;
+
+    :partOf [ :hasManifestation dan:antologia_high_school_ppp_2025 ] ;
+    :receivedAward dan:galileo_shots_2026 ;
+    :relatedTo dan:high_school_ppp_2025 .
+
+
+dan:galileo_shots_2026 a :Award ;
+
+    :title "Premio Shots" ;
+    :subtitle "Concorso nazionale racconti brevi" ;
+    :date "2026-07-15"^^xsd:date ;
+    :cover <https://galileoeditore.it/wp-content/uploads/2025/11/Premio-nazionale-shots-26-web@2x-1536x898.png> ;
+
+    :outcome "Terzo classificato" ;
+    :institution "Galileo Editore" ;
+    :awardedTo dan:addio_friuli ;
+    :isSubjectOf [ 
+        a :MediaObject ; 
+        :resourceLink <https://galileoeditore.it/vincitori-shots-2026/> ;
+        :category "Comunicato" ;
+        :source "Galileo Editore" ] .   
+
+
+dan:antologia_high_school_ppp_2025 a :Publication ;
+
+    :title "Pier Paolo Pasolini tra natura e cultura" ;
+    :subtitle "Geografie sentimentali e Confini linguistici. Con traduzione slovena a fronte" ;
+    :category "antologia" ;
+    :date "2026-10-28"^^xsd:date ;
+    :cover <assets/images/copertine/cover_pasolini_natura_cultura.jpg> ;
+
+    :publisher "Centro Studi Pier Paolo Pasolini" , 
+        "Progetto 4P";
+    :resourceLink <assets/documents/impaginato_high_school_pasolini.pdf#page=28> ;
+    :open true ;
+    :hasAuthor "AA.VV." ;
+    :isbn "979-12-5655-181-1" ;
+
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content """Il volume raccoglie gli elaborati dei giovani studenti e ricercatori protagonisti della High School Internazionale Pier Paolo Pasolini tra Natura e Cultura: Geografie Sentimentali e Confini Linguistici, realizzata nell’ambito del progetto transfrontaliero 4P.
+            Il percorso formativo, curato scientificamente da Angelo Favaro e promosso in collaborazione con il Centro Studi Pier Paolo Pasolini di Casarsa della Delizia, ha visto la partecipazione di 28 giovani ragazzi provenienti da diversi Paesi dell'Unione Europea. Tra Casarsa, Idrija e Nova Gorica, i partecipanti si sono confrontati con i luoghi chiave della biografia e della poetica pasoliniana, esplorando il profondo legame tra paesaggio, antropologia, linguaggi espressivi e traduzione interlinguistica, con particolare riferimento al dialogo tra la lingua italiana e quella slovena.
+            Il volume rappresenta la prima restituzione pubblica del lavoro intellettuale dei partecipanti: gli elaborati raccolti testimoniano il passaggio cruciale in cui un’esperienza formativa condivisa si trasforma in ricerca individuale, interpretazione e proposta culturale. 
+            La pubblicazione comprende una straordinaria pluralità di forme espressive tra cui saggi di ricerca, prove di scrittura creativa, traduzioni in lingua madre, sceneggiature e progetti turistico-letterari."""
+    ] ;
+    :isSubjectOf [
+        a :MediaObject ;
+        :category "comunicato" ;
+        :resourceLink <https://www.ita-slo.eu/it/notizie-ed-eventi/notizie/raccolta-degli-elaborati-della-high-school-internazionale>
+    ] .
+
+
+
+#inserire anche recensione asimov, videorecensione, intervista intesa san paolo
+#aggiungere a Element il parametro ignore

@@ -2,6 +2,12 @@
 @prefix dan: <http://github.com/danielecamagna/knowledge-graph/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @base <http://danielecamagna.github.io/> .
+@prefix copertina: <http://danielecamagna.github.io/assets/images/copertine/> .
+@prefix locandina: <http://danielecamagna.github.io/assets/images/locandine/> .
+@prefix progetto: <http://danielecamagna.github.io/assets/images/progetti/> .
+@prefix file: <http://danielecamagna.github.io/assets/documents/> .
+
+
 
 dan:DanieleCamagna :created dan:recensione_marina_mander ;
     :received dan:teen_un_premio_alla_scrittura ;
@@ -154,7 +160,7 @@ dan:liberta_e_responsabilita a :Publication ;
     :subtitle "Libertat i Responsabilitat" ;
     :date "2022-02"^^xsd:gYearMonth ;
     :category "antologia" ;
-    :cover <link-locale-github> ;
+    :cover copertina:sanna.jpeg ;
 
     :publisher "La Banya Edicions" ;
     :hasAuthor "AA.VV." ;
@@ -396,7 +402,7 @@ dan:vallecupola_ecosystem a :Project ;
 
     :relatedTo dan:vallecupola ;
 
-    :shownBy [:category "project"; :source "DHDKey"; :resourceLink <> ] ;
+#    :shownBy [:category "project"; :source "DHDKey"; :resourceLink <> ] ;
     :shownBy [:category "website"; :source "Vallecupola Ecosystem"; :resourceLink <https://vallecupola-ecosystem.github.io/Exhibition> ] ;
     :shownBy [:category "repository"; :source "GitHub"; :resourceLink <https://github.com/Vallecupola-Ecosystem/Exhibition> ] .
 
@@ -430,7 +436,7 @@ dan:vallecupola_spettacolo a :CreativeWork ;
     :subtitle "Note e Parole 2024" ;
     :category "spettacolo" ;
     :date "2024-09-20"^^xsd:date ;
-    :cover <https://i.ytimg.com/vi/eZRKpIoJ0WQ/sddefault.jpg?v=66ed2595> ;
+    :cover copertina:vallecupola_spettacolo.jpeg ;
     :relatedImage <> ;
     :hasDescription [
         a :Caption ;
@@ -447,7 +453,7 @@ dan:antologia_campiello_giovani_2024 a :Publication ;
     :title "Campiello Giovani 2024" ;
     :date "2024-09-20"^^xsd:date ;
     :category "antologia" ;
-    :cover <foto-copertina-campiello> ;
+    :cover copertina:campiello_giovani.jpeg ;
     :relatedImage <foto-evento-libri> ;
 
     :publisher "Fondazione Il Campiello" ;
@@ -744,9 +750,8 @@ dan:foto_topsy_kretts a :Publication ;
     :title "Foto" ;
     :date "2025-09"^^xsd:gYearMonth ;
     :category "racconto" ;
-    :cover <https://topsykretts.it/wp-content/uploads/2025/09/Foto-dipinto-ad-olio-che-ritrae-una-chat-di-Instagram-con-messaggi-e-foto-min-600x600.png> ,
-        <https://scontent.cdninstagram.com/v/t51.82787-15/545021842_17983453676893563_8655753221064777764_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=to52AHCsDnQQ7kNvwGEuZrt&_nc_oc=AdpYmrMxL75sOERG1t_Vzi26ueMqThc-XBd8mN5ALNPClwbFVl5XeyFlhQWf2WGoYDs&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=DpGLj-ynYrKQGRNfXk-xQQ&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUaFsMsbY1xxaB0g23ZZcJU9-keCRzJJfQl5xWlmS9VWg&oe=6B1DBC81> ;        
-    
+    :cover copertina:foto.jpg ;
+
     :publisher "Topsy Kretts" ;
     :hasAuthor dan:DanieleCamagna ;
     :resourceLink <https://topsykretts.it/foto/> ;
@@ -794,7 +799,7 @@ dan:premiazione_halyciae_2026 a :Event ;
     :subtitle "SalìberFest" ;
     :category "finale" ;
     :date "2026-07-24"^^xsd:date ;
-    :cover <https://scontent.fcia2-2.fna.fbcdn.net/v/t51.82787-15/747218185_18095405138629115_5128540695684932408_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1800&ctp=s1440x1800&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TtB2EcVNw_gQ7kNvwH4dc0R&_nc_oc=AdpMmKanmHJn8I_dRFk7QkYusY2XAgLT_HL8pmisS-P8-EDXIlolagXDuKwfHERvRZk&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=cqsowDMkhh2fk9s9xd9upQ&_nc_ss=7b389&oh=00_AQWAf1MK2YgMTvrh5-5MWgXfYgapYI2irQoBt2kauJDRkw&oe=6B1CB396> ;
+    :cover locandina:finale_halyciae_2026.jpg ;
     :relatedImage <> ;
 
     :place "Salemi, Castello Normanno Svevo" ;
@@ -807,7 +812,7 @@ dan:antologia_halyciae_2026 a :Publication ;
     :subtitle "Racconti Finalisti Premio Halyciae 2026" ;
     :category "antologia" ;
     :date "2026-07-24"^^xsd:date ;
-    :cover <https://scontent.fcia2-2.fna.fbcdn.net/v/t51.82787-15/746429365_18095405144629115_76200075372976873_n.jpg?stp=dst-jpg_tt6&cstp=mx1130x1412&ctp=s1130x1412&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VwwheW0NK6cQ7kNvwEV7Zci&_nc_oc=Adpme-rcE8apWOjcZ8kH6CB-xEsgskPkbDKA5Klp8JzEpmniC3mgCTpM2AkkJc_5_gk&_nc_zt=23&_nc_ht=scontent.fcia2-2.fna&_nc_gid=pKPIn0hRShxkZUdgh4vERA&_nc_ss=7b389&oh=00_AQVnVMUqDXMZ7WdZPgfPkhFoy1zQ8Gfo16U0-OOVI29yAQ&oe=6B1CAA3B> ;
+    :cover copertina:corpo.jpg ;
     :relatedImage <> ;
 
     :publisher "Associazione Liber...i" ;
@@ -867,15 +872,15 @@ dan:passioni_progetto a :Project ;
     :subtitle "La geografia delle emozioni nell'immaginario pasoliniano di Ragazzi di vita, a partire da un'applicazione di Sentiment Analysis" ;
     :date "2024-02"^^xsd:gYearMonth ;
     :date "2024-09"^^xsd:gYearMonth ;
-    :cover <> ;
+    :cover <https://www.ibs.it/images/9788811663454_0_0_536_0_75.jpg> ;
 
     :context "Laura Triennale in Lettere Moderne · La Sapienza" ;
     :status "Finito" ;
-    :hasDescription [
-        a :Caption ;
-        :title "Descrizione" ;
-        :content "descrizione del progetto"
-    ] ;
+#    :hasDescription [
+#        a :Caption ;
+#        :title "Descrizione" ;
+#        :content "descrizione del progetto"
+#    ] ;
 
     :presentedAt dan:finale_nabokov_2024 , 
                  dan:presentazione_passioni_salone_del_libro_2025 ,
@@ -1251,7 +1256,7 @@ dan:cilekler a :Project ;
     :title "Çilekler" ;
     :subtitle "Time Detective Interactive Experience" ;
     :date "2025-07"^^xsd:gYearMonth ;
-    :cover <./assets/images/cilekler_logo.jpg> ;
+    :cover <https://media.cultura.gov.it/mibac/files/boards/bec8803f226b6c1f1d4be3ed98d36b8e/Emilia%20Romagna/Musei%20civici%20d'arte%20antica%20-%20%20Museo%20d'arte%20industriale%20Davia%20Bargellini11.jpg> ;
     
     :context "accademico" ;
     :status "finito" ;
@@ -1263,7 +1268,7 @@ dan:cilekler a :Project ;
     ] ;
     :hasDocumentation <https://grandtuvalet.github.io/Cilekler/cilekler_documentation.html> ;
 
-    :shownBy [:category "project"; :source "DHDKey"; :resourceLink <> ] ;
+    #:shownBy [:category "project"; :source "DHDKey"; :resourceLink <> ] ;
     :shownBy [:category "website"; :source "Çilekler"; :resourceLink <https://grandtuvalet.github.io/Cilekler/> ] ;
     :shownBy [:category "repository"; :source "GitHub"; :resourceLink <https://github.com/grandtuvalet/cilekler> ] .
 
@@ -1274,11 +1279,11 @@ dan:leoberti a :Project ;
     :subtitle "Verso la costruzione di un modello per la datazione automatica di testi leopardiani" ;
     :date "2026-06"^^xsd:gYearMonth ;
     :date "2026-07"^^xsd:gYearMonth ;
-    :cover <./assets/images/leoberti_logo.jpg> ;
+    :cover progetto:leoberti_logo.jpg ;
 
     :context "accademico" ;
     :status "finito" ;
-    :hasDocumentation <./documents/paper_leoberti> ;
+    :hasDocumentation file:leoberti.pdf ;
 
     :hasDescription [
         a :Caption ;
@@ -1292,14 +1297,14 @@ dan:leoberti a :Project ;
 dan:ten_little_nodes a :Project ;
 
     :title "Ten Little Nodes" ;
-    :subtitle "A Network Analsysis of Agatha Christie’s Murder-Mystery Novel" ;
+    :subtitle "A Network Analysis of Agatha Christie’s Murder-Mystery Novel" ;
     :date "2025-12"^^xsd:gYearMonth ;
     :date "2026-04"^^xsd:gYearMonth ;
-    :cover <https://github.com/Computational-Detectives/And-Then-There-Were-Some/blob/main/images/project_logo.png> ;
+    :cover progetto:ten_little_nodes.png ;
 
     :context "accademico" ;
     :status "finito" ;
-    :hasDocumentation <./documents/paper_ten_little_nodes.pdf> ;
+    :hasDocumentation file:ten_little_nodes.pdf ;
 
 
     :hasDescription [
@@ -1350,11 +1355,11 @@ dan:antologia_high_school_ppp_2025 a :Publication ;
     :subtitle "Geografie sentimentali e Confini linguistici. Con traduzione slovena a fronte" ;
     :category "antologia" ;
     :date "2026-10-28"^^xsd:date ;
-    :cover <assets/images/copertine/cover_pasolini_natura_cultura.jpg> ;
+    :cover copertina:cover_impaginato_ppp.jpg ;
 
     :publisher "Centro Studi Pier Paolo Pasolini" , 
         "Progetto 4P";
-    :resourceLink <assets/documents/impaginato_high_school_pasolini.pdf#page=28> ;
+    :resourceLink <http://danielecamagna.github.io/assets/documents/impaginato_high_school_pasolini.pdf#page=28> ;
     :open true ;
     :hasAuthor "AA.VV." ;
     :isbn "979-12-5655-181-1" ;

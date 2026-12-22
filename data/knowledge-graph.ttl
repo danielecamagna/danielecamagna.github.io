@@ -1279,7 +1279,7 @@ dan:leoberti a :Project ;
     :subtitle "Verso la costruzione di un modello per la datazione automatica di testi leopardiani" ;
     :date "2026-06"^^xsd:gYearMonth ;
     :date "2026-07"^^xsd:gYearMonth ;
-    :cover progetto:leoberti_logo.jpg ;
+    :cover progetto:leoberti_logo.jpeg ;
 
     :context "accademico" ;
     :status "finito" ;

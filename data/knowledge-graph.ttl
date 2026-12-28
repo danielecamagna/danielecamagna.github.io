@@ -1338,7 +1338,7 @@ dan:leoberti a :Project ;
 
     :context "accademico" ;
     :status "finito" ;
-    :hasDocumentation file:leoberti.pdf ;
+    :documentationLink file:leoberti.pdf ;
 
     :hasDescription [
         a :Caption ;
@@ -1359,7 +1359,7 @@ dan:ten_little_nodes a :Project ;
 
     :context "accademico" ;
     :status "finito" ;
-    :hasDocumentation file:ten_little_nodes.pdf ;
+    :documentationLink file:ten_little_nodes.pdf ;
 
 
     :hasDescription [

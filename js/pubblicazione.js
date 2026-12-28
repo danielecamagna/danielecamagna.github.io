@@ -27,7 +27,7 @@
 
 // Collegati (relatedTo) con una di queste categorie diventano un pulsante sotto "Leggi"
 // (compaiono comunque anche tra gli Elementi correlati)
-const SHOW_CATEGORIES = ["spettacolo"];
+const SHOW_CATEGORIES = ["spettacolo", "corto"];
 
 // Logo dei negozi riconosciuti (file in assets/); gli altri negozi compaiono con il nome
 const STORES = [["amazon", "Amazon"], ["amzn", "Amazon"], ["ibs", "IBS"], ["feltrinelli", "Feltrinelli"],

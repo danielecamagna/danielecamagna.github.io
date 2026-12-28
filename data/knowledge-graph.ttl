@@ -869,8 +869,8 @@ dan:ciliegino_corto_cinematografico a :CreativeWork ;
 
     :shownBy [
         a :MediaObject ;
-        :category "video-corto" ;
-        :resourceLink '<iframe src="https://ai-video-contest.disi.unibo.it/video/ciliegino/?embed_media_shr=1" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' ;
+        :category "video" ;
+        :resourceLink "https://ai-video-contest.disi.unibo.it/video/ciliegino/?embed_media_shr=1" ;
         :source "Alma AI Video Contest" ;
         :shows dan:ciliegino_corto_cinematografico ;
     ] ;

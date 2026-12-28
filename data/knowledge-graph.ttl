@@ -436,7 +436,7 @@ dan:vallecupola_spettacolo a :CreativeWork ;
     :subtitle "Note e Parole 2024" ;
     :category "spettacolo" ;
     :date "2024-09-20"^^xsd:date ;
-    :cover copertina:vallecupola_spettacolo.jpeg ;
+    :cover copertina:vallecupola_spettacolo.JPEG ;
     :relatedImage <> ;
     :hasDescription [
         a :Caption ;
@@ -761,7 +761,7 @@ dan:foto_topsy_kretts a :Publication ;
     :isSubjectOf [:category "Daniele Camagna su Topsy Kretts"; :resourceLink <https://topsykretts.it/daniele-camagna/> ] .
 
 
-dan:DanieleCamagna :created dan:ciliegino ;
+dan:DanieleCamagna :created dan:ciliegino, dan:ciliegino_corto_cinematografico ;
     :received dan:premio_halyciae_2026 ;
     :participatedIn dan:premiazione_halyciae_2026 .
 
@@ -774,6 +774,7 @@ dan:ciliegino a :CreativeWork ;
 
     :receivedAward dan:premio_halyciae_2026 ;
     :presentedAt dan:premiazione_halyciae_2026 ;
+    :relatedTo dan:ciliegino_corto_cinematografico ;
 
     :partOf [:hasManifestation dan:antologia_halyciae_2026] .
 
@@ -821,6 +822,60 @@ dan:antologia_halyciae_2026 a :Publication ;
     :hasAuthor "AA.VV." ;
 
     :presentedAt dan:premiazione_halyciae_2026 .
+
+
+dan:ciliegino_corto_cinematografico a :CreativeWork ;
+
+    :title "Ciliegino" ;
+    :category "corto" ;
+    :cover copertina:ciliegino_corto.png ;
+    :relatedImage <> ;
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content """In un momento di noia, un uomo vedovo accetta il 
+        suggerimento giocoso di alcuni amici e installa un’applicazione che 
+        fa gemere di piacere il proprio laptop ogni volta che viene 
+        schiaffeggiato. Inizia così un’insolita interazione uomo-macchina 
+        che assume sfumature perturbanti, mescolando stimoli virtuali del 
+        pc, teneri ricordi della moglie Lilli e intromissioni ridicole e 
+        ributtanti dell’anziana che abita al piano di sopra, i cui freni 
+        inibitori sono allentati da età e malattia. In un crescendo, questi 
+        piani si confondono fino a slabbrare i confini tra vero e falso, 
+            virtuale e reale.
+
+        Corto in gara all'Alma AI Video Contest 2026."""
+    ] ;
+    :hasDescription [
+        a :Caption ;
+        :title "Specifiche tecniche" ;
+        :content """
+            Corto realizzato a costo zero con il supporto di intelligenza artificiale generativa.
+            Pianificazione progetto e prompt: Claude;
+            Immagini: Nano Banana;
+            Video: Omni;
+            Musica: Lyria;
+            Voci e sound design: ElevenLabs;
+            Montaggio: DaVinci Resolve."""
+    ] ;
+
+    :isSubjectOf [
+        a :MediaObject ;
+        :category "pagina-corto" ;
+        :resourceLink <https://ai-video-contest.disi.unibo.it/video/ciliegino/> ;
+        :source "Alma AI Video Contest" ;
+        :isAbout dan:ciliegino_corto_cinematografico ;
+    ] ;
+
+    :shownBy [
+        a :MediaObject ;
+        :category "video-corto" ;
+        :resourceLink '<iframe src="https://ai-video-contest.disi.unibo.it/video/ciliegino/?embed_media_shr=1" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' ;
+        :source "Alma AI Video Contest" ;
+        :shows dan:ciliegino_corto_cinematografico ;
+    ] ;
+
+    :relatedTo dan:ciliegino .
 
 
 dan:DanieleCamagna
@@ -1377,6 +1432,50 @@ dan:antologia_high_school_ppp_2025 a :Publication ;
         :category "comunicato" ;
         :resourceLink <https://www.ita-slo.eu/it/notizie-ed-eventi/notizie/raccolta-degli-elaborati-della-high-school-internazionale>
     ] .
+
+
+dan:DanieleCamagna a :Author ;
+    :created dan:prima_della_fine ;
+    :received dan:premio_sanna_2019 .
+
+
+dan:prima_della_fine a :CreativeWork ;
+
+    :title "Prima della fine" ;
+    :category "racconto" ;
+    
+    :partOf [ :hasManifestation dan:brividi ] ;
+    :receivedAward dan:premio_sanna_2019 .
+
+
+dan:premio_sanna_2019 a :Award ;
+
+    :title "Premio Sanna 2019" ;
+    :subtitle "Paura e coraggio" ;
+    :date "2019-05"^^xsd:gYearMonth ;
+
+    :outcome "finalista" ;
+    :institution "Associazione Il Sorriso di Filippo" ;
+
+    :awardedTo dan:prima_della_fine . 
+
+
+dan:brividi a :Publication ;
+
+    :title "Brividi" ;
+    :category "antologia" ;
+    :date "2019"^^xsd:gYear ;
+    :cover copertina:brividi.jpeg ;
+
+    :publisher "Associazione Il Sorriso di Filippo" ;
+    :hasAuthor "AA.VV." ;
+    :hasDescription [
+        a :Caption ;
+        :title "Descrizione" ;
+        :content "Raccolta contenente i racconti finalisti al Premio Letterario Nazionale Filippo Sanna 2019."
+    ] .
+
+
 
 
 
